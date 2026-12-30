@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neptune: From Spring to Sea</title>
+    <style>
+        body {
+            background-image: url('site_orbital.png');
+            background-size: cover;
+            color: #ffffff;
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgba(30, 40, 55, 0.85);
+            min-height: 100vh;
+        }
+        h1 { text-align: center; color: #f0e6d2; }
+        .cover {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .cover img {
+            max-width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 40px auto;
+            max-width: 800px;
+        }
+        .gallery-item {
+            background-color: rgba(255,255,255,0.05);
+            padding: 15px;
+            border-radius: 6px;
+            transition: transform 0.3s ease; /* Echo's suggestion */
+        }
+        .gallery-item:hover {
+            transform: translateY(-5px) scale(1.02);
+            background-color: rgba(255,255,255,0.1);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        .btn-group {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 0 10px;
+            background-color: #4a7c99;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #5f8eb0;
+        }
+        p { text-shadow: 1px 1px 2px rgba(0,0,0,0.6); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Neptune: From Spring to Sea</h1>
+
+        <div class="cover">
+            <img src="neptune_cover.png" alt="Cover of Neptune: From Spring to Sea">
+            <p>A tale of transformation and the sea.</p>
+        </div>
+
+        <!-- Full Gallery with Hover Effect -->
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="thumb1.png" alt="The Trident">
+                <span>The Trident: Silver and sharp, it cuts the surface of time.</span>
+            </div>
+            <div class="gallery-item">
+                <img src="thumb2.png" alt="The Festival">
+                <span>The Festival: A riot of color where the sky drinks the sea.</span>
+            </div>
+            <div class="gallery-item">
+                <img src="thumb3.png" alt="The Temple">
+                <span>The Temple: Deep blue swirls of wind and star-dust collide in the sanctuary of gods.</span>
+            </div>
+             <div class="gallery-item">
+                <img src="thumb4.png" alt="His Wife">
+                <span>His Wife: A silence as deep as the Mariana Trench, yet full of song.</span>
+            </div>
+            <div class="gallery-item">
+                <img src="thumb5.png" alt="The Deep Creature">
+                <span>The Deep Creature: Ancient shapes that move where no light touches.</span>
+            </div>
+            <div class="gallery-item">
+                <img src="thumb6.png" alt="The Sea-Horse">
+                <span>The Sea-Horse: A myth made flesh, leaping over the horizon.</span>
+            </div>
+             <div class="gallery-item">
+                <img src="thumb7.png" alt="The Nereid">
+                <span>The Nereid: She who remembers the taste of the stars before the salt.</span>
+            </div>
+        </div>
+
+        <!-- Assignment 7: Fixed Book Buttons -->
+        <div class="btn-group">
+            <a href="books/newest.pdf" class="btn">Download (PDF)</a>
+            <a href="books/newest_reader.html" class="btn">Read Online</a>
+        </div>
+
+        <p style="text-align: center; margin-top: 40px;">
+            <a href="index.html" class="btn">&larr; Back to Home</a>
+        </p>
+    </div>
+<script data-goatcounter="https://sunnylobster.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
